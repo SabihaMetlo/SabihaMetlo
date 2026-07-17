@@ -26,7 +26,7 @@ I'm building toward a remote AI/ML Engineering role — working with Python, mac
 
 | Project | Description | Stack |
 |---|---|---|
-| [Stock Price Prediction]([https://github.com/sabiha-metlo/your-repo](https://github.com/SabihaMetlo/Arch-Technologies-Internship/blob/main/Stock_Price_Prediction.ipynb)) | Regression model forecasting stock trends from time-series data | Python · Pandas · Scikit-learn |
+| [Stock Price Prediction](https://github.com/SabihaMetlo/Arch-Technologies-Internship/blob/main/Stock_Price_Prediction.ipynb) | Regression model forecasting stock trends from time-series data | Python · Pandas · Scikit-learn |
 | [Classification AI Model](https://github.com/SabihaMetlo/DecodeLab_AI_Internship/tree/main/Project2_Classification_AI) | ML classification system for structured data with accuracy evaluation | Python · Scikit-learn |
 | [AI Recommendation Logic](https://github.com/SabihaMetlo/DecodeLab_AI_Internship/tree/main/Project3_AI_Recommendation_Logic) | Similarity-based recommendation system using behavioral patterns | Python · Pandas |
 | [Titanic Survival Prediction](https://github.com/SabihaMetlo/Arch-Technologies-Internship/blob/main/Task_no_1_Titanic_Survival_Prediction_using_Machine_Learning.ipynb) | Binary classification with feature engineering and data cleaning | Python · Scikit-learn · Pandas |
