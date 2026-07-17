@@ -56,7 +56,7 @@ Data cleaning, EDA, and ML model building in Python on business datasets.
 
 ## 📬 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-sabiha--metlo-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/sabiha-metlo)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-sabiha--metlo-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/sabiha-metlo-7945bb328/)
 [![Email](https://img.shields.io/badge/Email-metlosabiha@gmail.com-D14836?style=flat&logo=gmail)](mailto:metlosabiha@gmail.com)
 
 ---
