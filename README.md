@@ -30,7 +30,7 @@ I'm building toward a remote AI/ML Engineering role — working with Python, mac
 | [Classification AI Model]([https://github.com/sabiha-metlo/your-repo](https://github.com/SabihaMetlo/DecodeLab_AI_Internship/tree/main/Project2_Classification_AI)) | ML classification system for structured data with accuracy evaluation | Python · Scikit-learn |
 | [AI Recommendation Logic]([https://github.com/sabiha-metlo/your-repo](https://github.com/SabihaMetlo/DecodeLab_AI_Internship/tree/main/Project3_AI_Recommendation_Logic)) | Similarity-based recommendation system using behavioral patterns | Python · Pandas |
 | [Titanic Survival Prediction]([https://github.com/sabiha-metlo/your-repo](https://github.com/SabihaMetlo/Arch-Technologies-Internship/blob/main/Task_no_1_Titanic_Survival_Prediction_using_Machine_Learning.ipynb)) | Binary classification with feature engineering and data cleaning | Python · Scikit-learn · Pandas |
-| [Rule-Based Chatbot]([https://github.com/sabiha-metlo/your-repo](https://github.com/SabihaMetlo/DecodeLab_AI_Internship/tree/main/Project-1-Rule-Based-Chatbot)) | Conversational chatbot using pattern matching and decision logic | Python |
+| [Rule-Based Chatbot](https://github.com/SabihaMetlo/DecodeLab_AI_Internship/tree/main/Project-1-Rule-Based-Chatbot) | Conversational chatbot using pattern matching and decision logic | Python |
 | [Movie Rating Analysis](https://github.com/SabihaMetlo/Arch-Technologies-Internship/blob/main/Movie_Rating_Prediction.ipynb) | EDA and predictive modeling on movie datasets | Python · Pandas · Matplotlib |
 
 ---
